@@ -11,7 +11,12 @@
   <strong>PageTurn</strong>
   <a href="index.php">Books</a>
   <a href="cart.php">Cart</a>
+<?php if (isset($_SESSION['user_id'])): ?>
+  <span>Hi, <?= htmlspecialchars($_SESSION['name']) ?></span>
+  <a href="logout.php">Logout</a>
+<?php else: ?>
   <a href="login.php">Login</a>
   <a href="register.php">Register</a>
+<?php endif; ?>
 </nav>
 <main>

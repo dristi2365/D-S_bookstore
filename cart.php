@@ -48,5 +48,8 @@ $total = 0;
   <h3>Total: Rs. <?= number_format($total, 2) ?></h3>
   <button>Update cart</button>
 </form>
+<form method="post" action="checkout.php">
+  <button>Checkout</button>
+</form>
 <?php endif; ?>
 </main></body></html>

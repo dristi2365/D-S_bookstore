@@ -33,6 +33,9 @@ $cats = $pdo->query("SELECT * FROM categories")->fetchAll();
     <h3><?= htmlspecialchars($p['title']) ?></h3>
     <p><?= htmlspecialchars($p['author']) ?><br><?= htmlspecialchars($p['category']) ?></p>
     <strong>Rs. <?= $p['price'] ?></strong>
+    <form method="post" action="cart.php">
+  <button name="add" value="<?= $p['id'] ?>">Add to cart</button>
+</form>
   </div>
 <?php endforeach; ?>
 </div>
